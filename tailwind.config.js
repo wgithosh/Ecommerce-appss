@@ -1,21 +1,22 @@
- /** @type {import('tailwindcss').Config} */
-export default {
-  content: ["./index.html", "./src/**/*.{js,jsx}"],
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: [
+    "./src/**/*.{js,jsx,ts,tsx}",
+  ],
   theme: {
     extend: {
       colors: {
-        primary: "#0A0A0A", // Jet Black
-        secondary: "#3B82F6", //
-                accent: "#8B5CF6", // 
-        neutralDark: "#111827", 
-        neutralLight: "#F9FAFB", //
+        primary: '#8B5CF6',     // Electric Violet
+        secondary: '#0EA5E9',   // Cyber Blue
+        accent: '#22C55E',      // Neon Green
+        dark: '#0F172A',        // Deep Navy
+        light: '#F8FAFC',       // Soft White
       },
       fontFamily: {
-        sans: ["Poppins", "sans-serif"],
-        body: ["Inter", "sans-serif"],
+        heading: ['Orbitron', 'sans-serif'],
+        body: ['Inter', 'sans-serif'],
       },
     },
   },
   plugins: [],
-};
- 
+}
